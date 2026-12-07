@@ -1,6 +1,6 @@
 # AI TLE Results
 
-Generated: `2026-12-07T02:00:23+00:00`
+Generated: `2026-12-07T17:20:11+00:00`
 Total picks: `75`
 Settled bets: `70`
 Pending: `1`
